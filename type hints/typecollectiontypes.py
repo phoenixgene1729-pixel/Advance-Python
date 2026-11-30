@@ -35,3 +35,21 @@ def get_user_info(user_id:int) -> dict[str, str] | None:
         1: {'name': 'Alice', 'email': 'alice@example.com'}}.get(user_id, None)
 print(get_user_info(1) )
 print(get_user_info(2) )  # Returns None since user_id 2 is not found
+
+# None handling
+
+# worst case
+
+def user_email(user_id:int) -> str:
+    user_info = get_user_info(user_id)
+    return user_info['email']  # This will raise a TypeError if user_info is None
+
+# best case
+
+def get_user_email(user_id:int) -> str|None:
+    user_info =get_user_info(user_id)
+    if user_info is None:
+        raise ValueError(f"User {user_id} not found")
+    return user_info['email']
+
+

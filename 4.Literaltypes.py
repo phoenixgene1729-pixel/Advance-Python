@@ -21,7 +21,7 @@ system_user= LLMMsg(role='system', content='This is a system message')
 user_msg= LLMMsg(role='user', content='This is a user message')
 
 # badcases
-system_user= LLMMsg(role='assistant', content='This is a system message')  # Invalid, will raise a validation error
+system_user= LLMMsg(role='sys', content='This is a system message')  # Invalid, will raise a validation error
 
 print(system_user)
 
