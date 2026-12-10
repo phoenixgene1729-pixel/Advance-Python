@@ -16,7 +16,7 @@ class User:
     def to_dict(self) -> dict[str,object]:
         return {'name': self.name,'address':self.address}
 
-
+#  Here it does not need an inheritance which is done by the protocols
 def save_to_json(obj:Serialize,path:str) -> None:
     import json
     with open(path, 'w') as f:

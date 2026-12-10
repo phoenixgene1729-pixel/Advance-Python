@@ -23,7 +23,7 @@ user_id = User_id(123)
 post_d = Post_id(345)
 
 print(checker(user_id))
-print(checker(post_d))
+print(checker(post_d)) #type checker would caught it on runtime
 
 
 
