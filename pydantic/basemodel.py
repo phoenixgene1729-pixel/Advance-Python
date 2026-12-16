@@ -9,7 +9,7 @@ class User(BaseModel):
     number : int
 
 # user1= User(name='Ram',email='ram@gmail.com',number=980801232)
-user1= User(name='Ram',email='ram@gmail.com')
+user1= User(name='Ram',email='ram@gmail.com') # it gives error because of no missing 'number'
 
 print(user1)
 
